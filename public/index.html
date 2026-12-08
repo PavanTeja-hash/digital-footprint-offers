@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Digital Footprint | Year-End Sale 2027 | Premium 3D Website at &#8377;11,999</title>
+<meta name="description" content="The Year-End Offer Book from Digital Footprint, Bengaluru. Premium 3D website at Rs 11,999, modern website at Rs 9,999, static website at Rs 7,999. Silver, Gold and Platinum growth packages at the lowest prices ever. Offer ends 31 December 2026.">
+<meta name="theme-color" content="#05070D">
+<meta property="og:title" content="The Year-End Offer Book | Digital Footprint">
+<meta property="og:description" content="Premium 3D website at Rs 11,999. Up to 70% off websites and growth packages until 2027 begins.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body class="is-loading">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <p class="loader__k">Digital Footprint presents</p>
+  <div class="odo"><span>2</span><span>0</span><span>2</span><span class="odo__last"><span class="odo__col"><i>6</i><i>7</i></span></span></div>
+  <p class="loader__t">The Year-End Offer Book</p>
+  <i class="loader__flash"></i>
+</div>
+
+<canvas class="dust" id="dust" aria-hidden="true"></canvas>
+<div class="beams" aria-hidden="true"><i></i><i></i></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Digital Footprint, back to the cover"><img src="logo-white.png" alt="digital footprint, Build Promote Grow" width="196" height="42"></a>
+  <nav class="nav__links" aria-label="Chapters"><a href="#ch-offer" data-ch="offer">The offer</a><a href="#ch-web" data-ch="web">Websites</a><a href="#work-lib" data-ch="work" data-lib>Our work</a><a href="#ch-pack" data-ch="pack">Packages</a><a href="#ch-serv" data-ch="serv">Services</a></nav>
+  <p class="nav__cd" aria-label="Offer ends in"><span>Ends in</span><b class="cd" data-fmt="short">00d 00:00:00</b></p>
+  <a class="nav__work" href="#work-lib" data-lib>Our work</a>
+  <a class="nav__cta" href="#ch-claim" data-ch="claim">Claim offer</a>
+</header>
+<div class="ticker" aria-hidden="true"><div class="ticker__row" id="ticker"><span>Premium 3D website <b>&#8377;11,999</b> <s>&#8377;19,999</s></span><i></i><span>With any service <b>&#8377;9,999</b> <s>&#8377;29,999</s></span><i></i><span>Modern website <b>&#8377;9,999</b> <s>&#8377;19,999</s></span><i></i><span>Static website <b>&#8377;7,999</b> <s>&#8377;12,999</s></span><i></i><span>Silver <b>&#8377;17,999</b> <s>&#8377;30,000</s></span><i></i><span>Gold <b>&#8377;29,999</b> <s>&#8377;50,000</s></span><i></i><span>Platinum <b>best deal ever</b></span><i></i><span>Code <b>YEAREND2026</b></span><i></i></div></div>
+
+<main id="top">
+<section class="album" id="album" aria-label="The Year-End Offer Book">
+  <div class="album__pin" id="album-pin">
+    <div class="ghost" aria-hidden="true">2027</div>
+    <div class="callouts" aria-hidden="true">
+      <div class="callout callout--l"><p class="callout__k">Year-End Sale</p><p class="callout__h">The best offer<br><em>we have ever made.</em></p><p class="callout__p">Premium 3D websites from <b>&#8377;11,999</b>. Growth packages at the lowest prices ever. Until 2027 begins.</p></div>
+      <div class="callout callout--end"><p class="callout__k">That is the whole book</p><p class="callout__h">Prices close when<br><em>2027 begins.</em></p><a class="btn-out" href="#ch-claim" data-ch="claim">Claim your offer</a><a class="btn-out btn-out--g" href="#top">Back to the cover</a></div>
+      <div class="callout callout--r"><p class="callout__big">Up to<br><b>70%</b><br>off</p><p class="callout__hint"><span class="mouse"></span>Scroll, or drag<br>the page corner</p></div>
+    </div>
+    <div class="stage" id="stage" data-lenis-prevent>
+      <div class="bookwrap" id="bookwrap"></div>
+      <i class="book__floor" aria-hidden="true"></i>
+    </div>
+    <div class="ctrl">
+      <button class="ctrl__btn" id="prev" type="button" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="ctrl__mid"><p class="ctrl__lbl" id="ctrl-lbl">Cover</p><div class="ctrl__dots" id="dots"></div></div>
+      <button class="ctrl__btn" id="next" type="button" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="ctrl__work" type="button" data-lib>Our work <span id="ctrl-work-n">128 websites</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- the album pages. script.js binds them into 3D leaves (two per leaf on wide screens, one per leaf on phones) -->
+<template id="pages">
+
+  <!-- 0 · front cover -->
+  <article class="page cover" data-ch="cover" data-title="Cover">
+    <i class="guard g1"></i><i class="guard g2"></i><i class="guard g3"></i><i class="guard g4"></i>
+    <img class="cover__logo" src="logo-white.png" alt="digital footprint">
+    <p class="cover__ed">The Year-End<br>Offer Book</p>
+    <p class="cover__year" aria-label="2027">2027</p>
+    <p class="cover__sale">Year-End Sale</p>
+    <p class="cover__off">Up to <b>70%</b> off</p>
+    <p class="cover__foot">Build &middot; Promote &middot; Grow</p>
+    <i class="cover__shine"></i>
+  </article>
+
+  <!-- 1 · inside cover -->
+  <article class="page endpaper" data-ch="offer" data-title="A note from us">
+    <div class="endpaper__in">
+      <p class="k">A note before you turn the page</p>
+      <p class="letter">This book holds the lowest prices we have ever put on a website, and very likely the lowest you will find anywhere in the market.</p>
+      <p class="letter">They exist for one reason: to start 2027 with a lot of new businesses online, ranking and getting calls.</p>
+      <p class="letter">When the clock on the next page hits zero, these prices close.</p>
+      <p class="sign">Team Digital Footprint<span>Halasuru, Bengaluru</span></p>
+    </div>
+    <p class="folio">01</p>
+  </article>
+
+  <!-- 2 · the big offer -->
+  <article class="page" id="ch-offer" data-ch="offer" data-title="The offer">
+    <p class="run"><span>Year-End Sale</span><span>2027</span></p>
+    <p class="k">The year-end offer</p>
+    <p class="mega"><span class="mega__up">Up to</span><b class="count" data-to="70">70</b><span class="mega__pc">%<i>off</i></span></p>
+    <p class="lead">On websites, growth packages and custom builds. The biggest sale we have ever run.</p>
+    <div class="clock">
+      <p class="clock__k">Offer closes when 2027 begins</p>
+      <div class="clock__row cd" data-fmt="boxes"><span><b>00</b><i>days</i></span><span><b>00</b><i>hrs</i></span><span><b>00</b><i>min</i></span><span><b>00</b><i>sec</i></span></div>
+    </div>
+    <div class="ticket">
+      <div><p class="ticket__k">Promo code</p><p class="ticket__code">YEAREND2026</p></div>
+      <button class="ticket__btn copy" type="button" data-copy="YEAREND2026">Copy</button>
+    </div>
+    <p class="gift"><b>Free with the code:</b> Google Business Profile and SEO audit.</p>
+    <p class="folio">02</p>
+  </article>
+
+  <!-- 3 · premium 3D website, visual -->
+  <article class="page p-hero" id="ch-web" data-ch="web" data-title="Premium 3D website">
+    <p class="run"><span>Websites &middot; Hot sale</span><span>No. 01</span></p>
+    <p class="ribbon">Hot sale of the year</p>
+    <div class="cube3d" aria-hidden="true"><div class="cube3d__in"><i></i><i></i><i></i><i></i><i></i><i></i></div><i class="cube3d__glow"></i></div>
+    <h2 class="h">Premium<br><em>3D website</em></h2>
+    <p class="lead">The kind of site people stop scrolling for. Real 3D, cinematic scroll animations, built to look like a brand ten times your size.</p>
+    <ul class="ticks"><li>Custom 3D scenes and animations</li><li>Smooth scroll, built for phones too</li><li>Fast, SEO-ready and secure</li><li>WhatsApp, maps and enquiry forms</li></ul>
+    <p class="folio">03</p>
+  </article>
+
+  <!-- 4 · premium 3D website, price -->
+  <article class="page" data-ch="web" data-title="Premium 3D website">
+    <p class="run"><span>Websites &middot; Hot sale</span><span>2027</span></p>
+    <p class="k">Premium 3D website</p>
+    <div class="price price--xl"><s class="was">&#8377;19,999</s><b class="now" data-from="19999" data-to="11999">&#8377;11,999</b></div>
+    <p class="save">You save &#8377;8,000</p>
+    <div class="p4row"><p class="lead">No agency in the market is selling a real 3D website at this price. We checked.</p><p class="stamp" aria-hidden="true"><span>Best price<br>in the<br>market</span></p></div>
+    <div class="combo">
+      <p class="combo__k">Pair it with any other service</p>
+      <div class="price"><s class="was">&#8377;29,999</s><b class="now" data-from="29999" data-to="9999">&#8377;9,999</b></div>
+      <p class="combo__p">Take SEO, ads, social media or any package with us and the full premium 3D website drops to &#8377;9,999.</p>
+    </div>
+    <a class="btn" href="#ch-claim" data-ch="claim">Claim this price</a>
+    <p class="folio">04</p>
+  </article>
+
+  <!-- 5 · modern website -->
+  <article class="page" data-ch="web" data-title="Modern website">
+    <p class="run"><span>Websites</span><span>No. 02</span></p>
+    <div class="mock mock--browser" aria-hidden="true"><i class="mock__bar"><b></b><b></b><b></b></i><div class="mock__body"><i class="mk mk--hero"></i><i class="mk mk--t"></i><i class="mk mk--t mk--s"></i><div class="mk__row"><i></i><i></i><i></i></div></div></div>
+    <p class="k">Modern website</p>
+    <h2 class="h h--sm">Beautiful, <em>modern design.</em></h2>
+    <div class="price"><s class="was">&#8377;19,999</s><b class="now" data-from="19999" data-to="9999">&#8377;9,999</b></div>
+    <p class="save">Half price. Save &#8377;10,000</p>
+    <ul class="ticks"><li>Fresh, custom layout with animations</li><li>Mobile-first and fast</li><li>Contact forms, WhatsApp and Google Maps</li><li>Basic on-page SEO</li></ul>
+    <p class="folio">05</p>
+  </article>
+
+  <!-- 6 · basic static website -->
+  <article class="page" data-ch="web" data-title="Static website">
+    <p class="run"><span>Websites</span><span>No. 03</span></p>
+    <div class="mock mock--phone" aria-hidden="true"><div class="mock__body"><i class="mk mk--hero"></i><i class="mk mk--t"></i><i class="mk mk--t mk--s"></i><i class="mk mk--btn"></i></div></div>
+    <p class="k">Basic static website</p>
+    <h2 class="h h--sm">Clean, <em>professional.</em></h2>
+    <div class="price"><s class="was">&#8377;12,999</s><b class="now" data-from="12999" data-to="7999">&#8377;7,999</b></div>
+    <p class="save">Save &#8377;5,000</p>
+    <ul class="ticks"><li>Professional pages for your business</li><li>Works on every phone</li><li>Click to call and WhatsApp</li><li>Perfect first website</li></ul>
+    <p class="folio">06</p>
+  </article>
+
+  <!-- 7 · custom website + compare -->
+  <article class="page" data-ch="web" data-title="Custom website">
+    <p class="run"><span>Websites</span><span>No. 04</span></p>
+    <p class="k">Custom website development</p>
+    <h2 class="h h--sm">Built around <em>your business.</em></h2>
+    <div class="price"><span class="from">Starting at</span><b class="now now--plain">&#8377;25,000</b></div>
+    <p class="lead lead--sm">Portals, e-commerce, booking systems, dashboards. If you can describe it, we can build it.</p>
+    <table class="cmp" aria-label="Website plans compared">
+      <thead><tr><th></th><th>Static</th><th>Modern</th><th>3D</th><th>Custom</th></tr></thead>
+      <tbody>
+        <tr><td>Mobile ready</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Animations</td><td class="x">-</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Real 3D</td><td class="x">-</td><td class="x">-</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Custom features</td><td class="x">-</td><td class="x">-</td><td class="x">-</td><td>&#10003;</td></tr>
+        <tr class="cmp__p"><td>Year-end price</td><td>&#8377;7,999</td><td>&#8377;9,999</td><td>&#8377;11,999</td><td>&#8377;25k+</td></tr>
+      </tbody>
+    </table>
+    <p class="folio">07</p>
+  </article>
+
+  <!-- 8 · our work intro -->
+  <article class="page" id="ch-work" data-ch="work" data-title="Our work">
+    <p class="run"><span>Our work</span><span>Live</span></p>
+    <p class="k">Our work</p>
+    <h2 class="h">Don't take <em>our word</em> for it.</h2>
+    <p class="lead">These are real websites we have built. They are live right now. Open any of them on your phone.</p>
+    <div class="site site--big" data-i="0"></div>
+    <p class="folio">08</p>
+  </article>
+
+  <!-- 9 · our work -->
+  <article class="page" data-ch="work" data-title="Our work">
+    <p class="run"><span>Our work</span><span>Live</span></p>
+    <div class="site" data-i="1"></div>
+    <div class="site" data-i="2"></div>
+    <p class="folio">09</p>
+  </article>
+
+  <!-- 10 · our work + your site next -->
+  <article class="page" data-ch="work" data-title="Our work">
+    <p class="run"><span>Our work</span><span>Live</span></p>
+    <div class="site" data-i="3"></div>
+    <div class="next-site">
+      <p class="k">Next on this page</p>
+      <p class="h h--sm"><em>Your</em> website.</p>
+      <a class="btn btn--ghost" href="#ch-claim" data-ch="claim">Book it at the year-end price</a>
+    </div>
+    <p class="folio">10</p>
+  </article>
+
+  <!-- 11 · silver -->
+  <article class="page pk pk--silver" id="ch-pack" data-ch="pack" data-title="Silver package">
+    <p class="run"><span>Growth packages</span><span>Silver</span></p>
+    <p class="pk__badge">Silver</p>
+    <p class="pk__sub">Build your online presence</p>
+    <div class="price"><s class="was">&#8377;30,000</s><b class="now" data-from="30000" data-to="17999">&#8377;17,999</b><span class="per">/ month</span></div>
+    <ul class="ticks ticks--sm">
+      <li>Google Business Profile setup and monthly updates</li>
+      <li>Interactive website</li>
+      <li>Instagram page setup with 5 posts</li>
+      <li>YouTube channel setup with 5 videos</li>
+      <li>WhatsApp Business setup</li>
+      <li>LinkedIn page setup</li>
+      <li>Testimonials and reviews management</li>
+      <li>IndiaMART page setup</li>
+    </ul>
+    <p class="pk__out">Your digital foundation: found on Google, professional everywhere.</p>
+    <p class="folio">11</p>
+  </article>
+
+  <!-- 12 · gold -->
+  <article class="page pk pk--gold" data-ch="pack" data-title="Gold package">
+    <p class="run"><span>Growth packages</span><span>Gold</span></p>
+    <p class="pk__badge">Gold</p>
+    <p class="pk__sub">Power your business growth</p>
+    <div class="price"><s class="was">&#8377;50,000</s><b class="now" data-from="50000" data-to="29999">&#8377;29,999</b><span class="per">/ month</span></div>
+    <p class="pk__inc">Everything in Silver, with 8 Instagram posts, plus:</p>
+    <ul class="ticks ticks--sm">
+      <li>SEO to rank higher on Google</li>
+      <li>More reels featuring models</li>
+      <li>WhatsApp Status promo videos</li>
+      <li>Card and loyalty technology at a subsidised cost</li>
+    </ul>
+    <div class="pk__also"><p>Also inside, from Silver</p><span>Google Business Profile</span><span>Interactive website</span><span>YouTube, 5 videos</span><span>WhatsApp Business</span><span>LinkedIn page</span><span>Reviews management</span><span>IndiaMART page</span></div>
+    <p class="pk__out">Rank higher, post more, reach further.</p>
+    <p class="folio">12</p>
+  </article>
+
+  <!-- 13 · platinum -->
+  <article class="page pk pk--plat" data-ch="pack" data-title="Platinum package">
+    <p class="run"><span>Growth packages</span><span>Platinum</span></p>
+    <p class="pk__badge">Platinum</p>
+    <p class="pk__sub">Complete digital growth and AI automation</p>
+    <div class="price"><s class="was">&#8377;1,00,000</s><b class="now now--locked">&#8377;&bull;&bull;,&bull;&bull;&bull;</b></div>
+    <p class="save save--gold">Best deal ever. Call us to unlock the price.</p>
+    <p class="pk__inc">Everything in Gold, with 15 posts and 10 videos, plus:</p>
+    <ul class="ticks ticks--sm">
+      <li>Podcast creation and production</li>
+      <li>One telecalling and marketing executive</li>
+      <li>WhatsApp and Facebook automation</li>
+      <li>AI integrations: ChatGPT and data-feeding tools</li>
+    </ul>
+    <div class="pk__also"><p>Also inside, from Gold and Silver</p><span>SEO</span><span>Reels with models</span><span>WhatsApp Status videos</span><span>Card and loyalty tech</span><span>Google Business Profile</span><span>Interactive website</span><span>WhatsApp, LinkedIn, IndiaMART</span></div>
+    <a class="btn btn--gold" href="tel:+917090309696">Call to unlock</a>
+    <p class="folio">13</p>
+  </article>
+
+  <!-- 14 · custom packages + compare -->
+  <article class="page" data-ch="pack" data-title="Compare packages">
+    <p class="run"><span>Growth packages</span><span>Compare</span></p>
+    <p class="k">Side by side</p>
+    <table class="cmp cmp--pk" aria-label="Packages compared">
+      <thead><tr><th></th><th>Silver</th><th>Gold</th><th>Platinum</th></tr></thead>
+      <tbody>
+        <tr><td>Google Business Profile</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Interactive website</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Instagram posts</td><td>5</td><td>8</td><td>15</td></tr>
+        <tr><td>YouTube videos</td><td>5</td><td>5</td><td>10</td></tr>
+        <tr><td>WhatsApp, LinkedIn, IndiaMART</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>SEO</td><td class="x">-</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Reels with models</td><td class="x">-</td><td>&#10003;</td><td>&#10003;</td></tr>
+        <tr><td>Podcast</td><td class="x">-</td><td class="x">-</td><td>&#10003;</td></tr>
+        <tr><td>Telecalling executive</td><td class="x">-</td><td class="x">-</td><td>&#10003;</td></tr>
+        <tr><td>Automation and AI</td><td class="x">-</td><td class="x">-</td><td>&#10003;</td></tr>
+      </tbody>
+    </table>
+    <div class="custom">
+      <p class="k">Need a different mix?</p>
+      <p class="custom__p">We build <b>custom packages</b> from any of these services, around your goals and budget. Every service is also available on its own.</p>
+    </div>
+    <p class="folio">14</p>
+  </article>
+
+  <!-- 15 · marketing services -->
+  <article class="page" id="ch-serv" data-ch="serv" data-title="Marketing services">
+    <p class="run"><span>Services</span><span>Marketing</span></p>
+    <p class="k">Get found. Get chosen.</p>
+    <h2 class="h h--sm">Marketing <em>services</em></h2>
+    <ul class="svc">
+      <li><svg viewBox="0 0 32 32"><circle cx="14" cy="14" r="8"/><path d="M20 20l7 7"/></svg><div><b>SEO optimisation</b><span>Rank on Google for the searches your buyers make.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><path d="M5 25V12M12 25V7M19 25v-9M26 25V4"/></svg><div><b>Google Ads</b><span>Show up at the exact moment someone is ready to buy.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><path d="M4 16c4-8 8-8 12 0s8 8 12 0"/></svg><div><b>Meta Ads</b><span>Facebook and Instagram campaigns that bring enquiries.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><rect x="6" y="6" width="20" height="20" rx="6"/><circle cx="16" cy="16" r="5"/></svg><div><b>Social media management</b><span>Posts, reels and stories planned and published for you.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><path d="M16 4l3.5 8 8.5.8-6.5 5.7 2 8.5L16 22.5 8.5 27l2-8.5L4 12.8l8.5-.8z"/></svg><div><b>Google Business Profile and reviews</b><span>A listing that wins the map search, and reviews that win trust.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="M13 12l7 4-7 4z"/></svg><div><b>Content creation</b><span>Reels, YouTube videos, WhatsApp Status and podcasts.</span></div></li>
+    </ul>
+    <p class="folio">15</p>
+  </article>
+
+  <!-- 16 · technology services -->
+  <article class="page" data-ch="serv" data-title="Technology services">
+    <p class="run"><span>Services</span><span>Technology</span></p>
+    <p class="k">Work smarter, not harder.</p>
+    <h2 class="h h--sm">Technology <em>and AI</em></h2>
+    <ul class="svc">
+      <li><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M11 27h10M16 22v5"/></svg><div><b>Websites</b><span>Static, modern, premium 3D and fully custom builds.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="4"/><path d="M16 4v5M16 23v5M4 16h5M23 16h5M7.5 7.5l3.5 3.5M21 21l3.5 3.5M24.5 7.5L21 11M11 21l-3.5 3.5"/></svg><div><b>System automation</b><span>WhatsApp and Facebook replies, follow-ups and workflows on autopilot.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="3"/><path d="M12 4v4M20 4v4M12 24v4M20 24v4M4 12h4M4 20h4M24 12h4M24 20h4"/></svg><div><b>AI tools and integrations</b><span>ChatGPT and AI assistants trained on your business data.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><rect x="4" y="5" width="10" height="10" rx="2"/><rect x="18" y="5" width="10" height="10" rx="2"/><rect x="4" y="19" width="10" height="8" rx="2"/><rect x="18" y="19" width="10" height="8" rx="2"/></svg><div><b>Custom ERP</b><span>Stock, billing, staff and operations in one place.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><circle cx="11" cy="11" r="4"/><circle cx="22" cy="13" r="3"/><path d="M4 26c0-5 3-8 7-8s7 3 7 8M18 26c0-4 2-6 4-6s5 2 5 6"/></svg><div><b>Custom CRM</b><span>Every lead tracked from first call to closed sale.</span></div></li>
+      <li><svg viewBox="0 0 32 32"><path d="M4 26h24M7 26V14h5v12M14 26V8h5v18M21 26V18h5v8"/></svg><div><b>Management systems</b><span>Complete software to run your firm, built to fit how you work.</span></div></li>
+    </ul>
+    <p class="folio">16</p>
+  </article>
+
+  <!-- 17 · how to start + why us -->
+  <article class="page" data-ch="claim" data-title="How it works">
+    <p class="run"><span>Getting started</span><span>2027</span></p>
+    <p class="k">Three steps to 2027</p>
+    <ol class="steps">
+      <li><b>01</b><div><p>Call or message us</p><span>Tell us about your business and goals.</span></div></li>
+      <li><b>02</b><div><p>Get your plan</p><span>We recommend the offer that fits.</span></div></li>
+      <li><b>03</b><div><p>Start growing</p><span>We set up, launch and support you.</span></div></li>
+    </ol>
+    <div class="why">
+      <div><b>Strategy driven</b><span>Every plan starts with your goals.</span></div>
+      <div><b>Results focused</b><span>Built to bring real enquiries.</span></div>
+      <div><b>Custom solutions</b><span>Packages that fit your business.</span></div>
+      <div><b>Long-term support</b><span>A partner who grows with you.</span></div>
+    </div>
+    <p class="folio">17</p>
+  </article>
+
+  <!-- 18 · claim -->
+  <article class="page claim" id="ch-claim" data-ch="claim" data-title="Claim your offer">
+    <p class="run"><span>Claim</span><span>YEAREND2026</span></p>
+    <p class="k">Lock in your price</p>
+    <h2 class="h h--sm">Claim your <em>offer.</em></h2>
+    <form class="form" id="claim" novalidate>
+      <label class="fld"><span>Your name</span><input name="name" autocomplete="name" required maxlength="60"></label>
+      <label class="fld"><span>Mobile number</span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" required maxlength="14" placeholder="10 digit mobile"></label>
+      <label class="fld"><span>Business name</span><input name="biz" maxlength="80" placeholder="optional"></label>
+      <label class="fld fld--sel"><span>I want <i>(tap to choose)</i></span><div class="sel"><select name="offer">
+        <option>Premium 3D website, Rs 11,999</option>
+        <option>Premium 3D website with a service, Rs 9,999</option>
+        <option>Modern website, Rs 9,999</option>
+        <option>Basic static website, Rs 7,999</option>
+        <option>Custom website, from Rs 25,000</option>
+        <option>Silver package, Rs 17,999</option>
+        <option>Gold package, Rs 29,999</option>
+        <option>Platinum package, best deal</option>
+        <option>A custom package</option>
+        <option>Not sure, help me choose</option>
+      </select><b class="sel__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></b></div></label>
+      <button class="btn btn--wide" type="submit">Send on WhatsApp</button>
+      <p class="form__st" id="claim-st" role="status" aria-live="polite"></p>
+    </form>
+    <p class="claim__or">Prefer to talk? Call <a href="tel:+917090309696">+91 70903 09696</a></p>
+    <p class="folio">18</p>
+  </article>
+
+  <!-- 19 · back cover -->
+  <article class="page cover cover--back" data-ch="claim" data-title="Back cover">
+    <i class="guard g1"></i><i class="guard g2"></i><i class="guard g3"></i><i class="guard g4"></i>
+    <img class="cover__logo" src="logo-white.png" alt="digital footprint">
+    <p class="back__line">Your growth.<br><em>Our digital expertise.</em></p>
+    <div class="back__c">
+      <a href="tel:+917090309696">+91 70903 09696</a>
+      <a href="tel:+919353674689">+91 93536 74689</a>
+      <span>Halasuru, Bengaluru</span>
+    </div>
+    <p class="cover__foot">See you in 2027</p>
+  </article>
+</template>
+</main>
+
+<div class="lib" id="work-lib" hidden data-lenis-prevent>
+  <div class="lib__bar">
+    <img src="logo-white.png" alt="digital footprint" class="lib__logo">
+    <p class="lib__t">Our work <span id="lib-count"></span></p>
+    <button class="lib__x" type="button" data-lib-close aria-label="Close our work"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="lib__lead">Pick an industry. Each album opens into the websites we built for it.</p>
+  <div class="lib__grid" id="lib-grid"></div>
+</div>
+<div class="viewer" id="viewer" hidden data-lenis-prevent>
+  <div class="viewer__bar">
+    <button class="viewer__back" type="button" data-viewer-close><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>All industries</button>
+    <p class="viewer__t" id="viewer-t"></p>
+    <button class="lib__x" type="button" data-lib-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="viewer__stage" id="viewer-stage"></div>
+  <div class="viewer__ctrl"><button class="ctrl__btn" id="v-prev" type="button" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><p id="v-lbl"></p><button class="ctrl__btn" id="v-next" type="button" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+
+<footer class="foot">
+  <div class="foot__in">
+    <img class="foot__logo" src="logo-white.png" alt="digital footprint, Build Promote Grow">
+    <div class="foot__c"><a href="tel:+917090309696">+91 70903 09696</a><a href="tel:+919353674689">+91 93536 74689</a><span>Halasuru, Bengaluru</span></div>
+    <a class="foot__top" href="#top">Back to the cover &uarr;</a>
+  </div>
+  <p class="foot__base">&copy; 2026 Digital Footprint. Year-end prices valid until 31 December 2026, 11:59 PM.</p>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="vendor/page-flip.js"></script>
+<script src="work.js?v=3"></script>
+<script src="script.js?v=4"></script>
+</body>
+</html>
