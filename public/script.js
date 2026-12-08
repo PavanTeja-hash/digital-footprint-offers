@@ -236,7 +236,7 @@
     $$(".fld", form).forEach(x => x.classList.remove("is-bad"));
     if (!name) { form.elements.name.closest(".fld").classList.add("is-bad"); st.textContent = "Please add your name."; return; }
     if (!/^[6-9]\d{9}$/.test(phone)) { form.elements.phone.closest(".fld").classList.add("is-bad"); st.textContent = "Please add a valid 10 digit mobile number."; return; }
-    const msg = `Hi Digital Footprint, I want to claim the year-end offer.\n\nName: ${name}\nMobile: ${phone}${biz ? `\nBusiness: ${biz}` : ""}\nOffer: ${f.get("offer")}\nPromo code: YEAREND2026`;
+    const msg = `Hi Digital Footprint, I want to claim the year-end offer.\n\nName: ${name}\nMobile: ${phone}${biz ? `\nBusiness: ${biz}` : ""}\nOffer: ${f.get("offer")}`;
     window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     st.textContent = "Opening WhatsApp. Your price is locked once we reply.";
   });
