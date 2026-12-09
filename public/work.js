@@ -161,7 +161,6 @@ window.dfShot = img => {
       vLbl.textContent = `${String(st + 1).padStart(2, "0")} / ${String(tot).padStart(2, "0")}`;
     };
     pf.on("init", sync); pf.on("flip", sync); pf.on("changeOrientation", sync);
-    pf.on("changeState", e => viewer.classList.toggle("is-turning", e.data !== "read"));
     if (window.gsap) gsap.fromTo(vStage, { scale: .6, opacity: 0, rotationX: 25, y: 60 }, { scale: 1, opacity: 1, rotationX: 0, y: 0, duration: .9, ease: "expo.out", transformPerspective: 1400, clearProps: "transform,opacity" });
   }
   function closeViewer(instant) {
