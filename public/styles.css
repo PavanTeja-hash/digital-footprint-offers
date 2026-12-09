@@ -468,8 +468,44 @@ html.lib-on{overflow:hidden}
 .ctrl__work:hover{background:#d92f25}
 @media (max-width:1040px){.ctrl__work{display:none}}
 
-/* WhatsApp floating button */
-.wa-fab{position:fixed;bottom:24px;right:24px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:transform .25s,box-shadow .25s}
-.wa-fab svg{width:30px;height:30px}
-.wa-fab:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,.4)}
-@media (max-width:600px){.wa-fab{bottom:16px;right:16px;width:50px;height:50px}.wa-fab svg{width:26px;height:26px}}
+/* ===== v8: contact strip, alignment fixes, 30% off pricing ===== */
+.pgc{position:absolute;bottom:5cqw;left:8cqw;right:8cqw;display:flex;justify-content:space-between;align-items:center;gap:2cqw;margin:0;font-size:2cqw;letter-spacing:.06em;color:var(--mute);pointer-events:auto;z-index:2}
+.pgc a{color:inherit;text-decoration:none;white-space:nowrap}
+.pgc a:hover{color:var(--blue2)}
+.pgc--cover{bottom:2.6cqw;left:12cqw;right:12cqw;color:rgba(255,255,255,.62)}
+.pgc--cover a:hover{color:#fff}
+.cover--back .pgc{display:none}
+.back__c a.back__mail{font-family:var(--body);font-weight:500;font-size:3.4cqw;letter-spacing:.02em}
+/* prices: original struck through above the year-end price */
+.price--xl{flex-direction:column;align-items:center;gap:.6cqw}
+.price--xl .was{font-size:4.6cqw;display:block;width:max-content}
+.price--xl .was::after{transform:scaleX(1) rotate(-8deg)}
+/* page 3: browser mock fully inside its frame */
+.mock--browser{height:auto}
+.mock--browser .mk--hero{height:7cqw}
+.mock--browser .mk__row i{height:4.6cqw}
+.mock--browser .mock__body{padding:2.2cqw 2.4cqw 2.6cqw}
+/* page 4: cube sits above the copy, never behind it */
+.p-hero{justify-content:center;padding-bottom:11cqw}
+.p-hero .cube3d{position:relative;top:auto;right:auto;flex:none;width:30cqw;height:30cqw;margin:-3cqw auto 0;scale:.6}
+.p-hero .ribbon{top:10.5cqw}
+.p-hero .h{font-size:9.4cqw;margin-bottom:2.6cqw}
+.p-hero .price--xl .now{font-size:15.5cqw}
+/* page 6: heading + table centred together */
+.cmp{margin-top:1cqw;margin-bottom:0}
+.cmp__was td{color:var(--mute);font-size:2.7cqw;border-bottom:0;padding-bottom:.6cqw}
+.cmp__was s{text-decoration-color:#FF5468}
+.cmp__p td{padding-top:.6cqw}
+/* page 9: card and "your website" block evenly spaced */
+.next-site{margin-top:3cqw;margin-bottom:0}
+/* page 10: compact rows, prices inline */
+#ch-pack{justify-content:center;padding-top:12cqw;padding-bottom:11cqw}
+#ch-pack .h{margin-bottom:1.6cqw}
+#ch-pack .lead--sm{margin-bottom:2.4cqw;font-size:2.8cqw}
+#ch-pack .svc li{padding:1.9cqw 0;gap:3cqw}
+#ch-pack .svc svg{width:5.6cqw;height:5.6cqw}
+#ch-pack .svc b{font-size:3.2cqw}
+#ch-pack .svc span{font-size:2.6cqw}
+.svc span s,.svc span b{display:inline;font-size:inherit;margin:0}
+.svc span s{color:var(--mute)}
+.svc span b{font-family:var(--disp);font-weight:700;color:var(--ink)}
