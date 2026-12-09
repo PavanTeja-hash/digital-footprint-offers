@@ -81,6 +81,10 @@ main{position:relative;z-index:1}
 .book__floor{z-index:-1;position:absolute;left:50%;bottom:-6px;width:min(70%,900px);translate:-50% 0;height:40px;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(10px);pointer-events:none}
 .stf__item{box-shadow:0 0 0 1px rgba(14,42,92,.12)}
 .pg--blank,.vp--blank{background:transparent!important;box-shadow:none!important;pointer-events:none}
+/* while a turn runs, StPageFlip leaves the unclipped cover / back cover underneath the turning leaf,
+   which shows as a "print" of that page for a split second. Hide only that static cover page during the turn. */
+.is-turning #book .stf__item.--simple:not([style*="clip"]):has(> .page.cover),
+#viewer.is-turning .stf__item.--simple.vp--cover:not([style*="clip"]){visibility:hidden!important}
 .pg{background:var(--paper)}
 
 /* page base, every size is relative to page width */
