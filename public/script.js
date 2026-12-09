@@ -100,6 +100,7 @@
     pf.on("changeOrientation", () => sync());
     pf.on("changeState", e => {
       flipping = e.data !== "read";
+      document.body.classList.toggle("is-turning", flipping);
       if (e.data === "flipping" || e.data === "user_fold") calls.classList.add("is-moving");
       else calls.classList.remove("is-moving");
     });
@@ -117,7 +118,7 @@
   function sync() {
     if (!pf) return;
     const r = pf.getBoundsRect();
-    if (r) { pw = r.pageWidth; stage.style.setProperty("--pw", pw + "px"); $(".callouts").style.setProperty("--pw", pw + "px"); }
+    if (r) { pw = r.pageWidth; $(".callouts").style.setProperty("--pw", pw + "px"); }
     orient = pf.getOrientation();
     const vis = visible();
     cur = pf.getCurrentPageIndex();
@@ -248,11 +249,11 @@
     const dpr = Math.min(devicePixelRatio || 1, 1.5);
     cw = innerWidth; ch = innerHeight;
     cv.width = cw * dpr; cv.height = ch * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = innerWidth < 700 ? 45 : 90;
+    const n = innerWidth < 700 ? 30 : 90;
     dots2 = Array.from({ length: n }, () => ({ x: Math.random() * cw, y: Math.random() * ch, r: Math.random() * 1.4 + .3, v: Math.random() * .25 + .05, t: Math.random() * 6.28, d: Math.random() * .4 + .6 }));
   }
   function dust() {
-    if (!document.hidden) {
+    if (!document.hidden && !flipping) {
       cx.clearRect(0, 0, cw, ch);
       const drift = cur * 14;
       for (const p of dots2) {
@@ -267,8 +268,10 @@
   }
 
   /* ---- resize: the library re-fits itself; we only refresh our chrome ---- */
-  let rT = 0;
-  addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => {
+  let rT = 0, lastW = innerWidth;
+  addEventListener("resize", () => {
+    if (!fine && innerWidth === lastW) return; // touch screens: height-only change is the address bar
+    lastW = innerWidth; clearTimeout(rT); rT = setTimeout(() => {
     dustSize();
     if (!pf) return;
     if ((innerWidth < 860) !== port) { const keep = visible()[0] || 0; make(keep); }

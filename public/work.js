@@ -44,6 +44,7 @@ window.dfShotUrl = u => `https://s0.wp.com/mshots/v1/${encodeURIComponent(u)}?w=
 window.dfShot = img => {
   if (img.dataset.state) return;
   img.dataset.state = "loading";
+  img.decoding = "async";
   let tries = 0;
   const base = window.dfShotUrl(img.dataset.shot);
   const box = img.parentNode;
