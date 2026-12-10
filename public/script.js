@@ -7,7 +7,8 @@
     { name: "Techragram", type: "Technology company", url: "https://www.techragram.com/" },
     { name: "Unicus Montessori", type: "Preschool chain", url: "https://unicus-montessori-mu.vercel.app/" },
     { name: "Pre Cafe", type: "Cafe and bakery", url: "https://pre-cafe-web-1.vercel.app/" },
-    { name: "Vaayuastraa", type: "Aerospace and drones", url: "https://vaayuastraa.vercel.app/" }
+    { name: "Vaayuastraa", type: "Aerospace and drones", url: "https://vaayuastraa.vercel.app/" },
+    { name: "Cornerstone Designs Studio", type: "Interior design studio", url: "https://corner-stone-tau.vercel.app/" }
   ];
   const WA = "917090309696";
   const DEADLINE = new Date("2027-01-01T00:00:00+05:30").getTime();

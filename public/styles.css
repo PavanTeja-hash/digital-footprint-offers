@@ -509,3 +509,7 @@ html.lib-on{overflow:hidden}
 .svc span s,.svc span b{display:inline;font-size:inherit;margin:0}
 .svc span s{color:var(--mute)}
 .svc span b{font-family:var(--disp);font-weight:700;color:var(--ink)}
+
+/* pages holding two site previews: keep both clear of the running header */
+.page:has(.site + .site) .site{width:62cqw;margin-bottom:3cqw}
+.page:has(.site + .site){padding-top:12cqw}
