@@ -102,6 +102,14 @@
     pf.on("changeState", e => {
       flipping = e.data !== "read";
       document.body.classList.toggle("is-turning", flipping);
+      // the empty page before the cover / after the back cover is see-through; when it is the page being
+      // revealed (closing the book from the first spread, or onto the back cover) it must hide the page under it
+      const bl = $$(".pg--blank", wrap);
+      if (bl.length === 2) {
+        const st = stateNow(), tot = states();
+        bl[0].classList.toggle("is-under", flipping && st === 1);
+        bl[1].classList.toggle("is-under", flipping && st === tot - 2);
+      }
       if (e.data === "flipping" || e.data === "user_fold") calls.classList.add("is-moving");
       else calls.classList.remove("is-moving");
     });

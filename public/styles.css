@@ -513,3 +513,5 @@ html.lib-on{overflow:hidden}
 /* pages holding two site previews: keep both clear of the running header */
 .page:has(.site + .site) .site{width:62cqw;margin-bottom:3cqw}
 .page:has(.site + .site){padding-top:12cqw}
+/* empty page under a turning cover: opaque so the page beneath it never shows through */
+.pg--blank.is-under{background:var(--bg)!important}
